@@ -1,0 +1,6 @@
+La plataforma tendría una interfaz sencilla para facilitar la participación de los ciudadanos.
+Contaría con un formulario para crear nuevas solicitudes con título, descripción y fecha.
+También tendría una vista donde se puedan consultar las solicitudes disponibles.
+Cada solicitud incluiría un botón para apoyar y un contador de apoyos recibidos.
+El diseño debe ser claro y fácil de usar para todos los usuarios.
+La interfaz no mostraría información privada de las personas registradas.

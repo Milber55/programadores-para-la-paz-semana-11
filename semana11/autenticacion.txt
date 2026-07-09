@@ -1,0 +1,6 @@
+El login es el proceso que permite identificar a un usuario antes de ingresar a una aplicación.
+Permite controlar el acceso a diferentes funciones según los permisos asignados.
+Algunas rutas deben estar protegidas porque pueden contener información privada o acciones administrativas.
+La protección evita accesos no autorizados y posibles modificaciones incorrectas.
+No se deben publicar contraseñas, tokens, claves de API ni datos personales sensibles.
+Una aplicación segura debe proteger la información de sus usuarios y mantener la privacidad.

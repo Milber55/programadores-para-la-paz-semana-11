@@ -1,0 +1,22 @@
+Entidad: Solicitud
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha_creacion
+- estado
+
+Propósito:
+Registrar solicitudes de la comunidad y permitir hacer seguimiento.
+
+Entidad: Usuario
+
+Campos principales:
+- id
+- nombre_usuario
+- correo
+- rol
+
+Propósito:
+Identificar usuarios y controlar los permisos de acceso.
